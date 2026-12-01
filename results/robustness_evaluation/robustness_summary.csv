@@ -1,0 +1,7 @@
+scenario,description,training_seeds,episodes_per_seed,mean_of_seed_means,sd_across_seed_means,mean_success_rate_pct
+standard,Standard reset,3,200,500.0,0.0,100.0
+angle_5deg,Start at +/-5 deg,3,200,500.0,0.0,100.0
+angle_10deg,Start at +/-10 deg,3,200,374.84,181.789,64.83
+cart_dv_0.5,Cart velocity +/-0.5 m/s,3,200,356.4117,44.6233,62.83
+cart_dv_1.0,Cart velocity +/-1.0 m/s,3,200,232.0717,193.3349,17.67
+pole_dw_0.5,Pole rate +/-0.5 rad/s,3,200,452.1867,44.944,87.5
